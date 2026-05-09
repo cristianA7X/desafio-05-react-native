@@ -18,7 +18,7 @@ export default function App() {
         />
         <Boton
           texto='+1'
-          presionar={() => setContador(contador + 1)}
+          presionar={() => setContador(contador + 5)}
           posicion='derecha'
           />
         <Boton
